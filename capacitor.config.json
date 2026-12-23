@@ -1,0 +1,15 @@
+{
+  "appId": "com.ripsulli.rosary",
+  "appName": "Holy Rosary",
+  "webDir": "www",
+  "backgroundColor": "#0a0707",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "style": "DARK"
+    }
+  }
+}
